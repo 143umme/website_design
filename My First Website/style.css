@@ -1,0 +1,347 @@
+ * {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', system-ui, sans-serif;
+  background: #f8f9fa;
+  color: #333;
+  line-height: 1.6;
+}
+
+/* Header */
+header {
+  background: white;
+  color: black;
+  padding: 1rem 5%;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);   
+}
+
+/* Container to align logo left + menu right */
+.header-container {
+  max-width: 1400px;           
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;   
+  align-items: center;
+}
+
+/* Logo – left side */
+.logo {
+  font-size: 1.8rem;
+  font-weight: bold;
+  display: flex;
+  padding: auto;
+  align-items: left;         
+  gap: 0.5rem;
+  color: black;             
+}
+
+.logo span {
+  font-size: 2.2rem;          
+}
+
+.menu-icon {
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  align-items: end;
+  width: 40px;
+  gap: 7px;                    /
+ 
+}
+
+.menu-icon div {
+  width: 100%;
+  height: 5px;
+  background-color: #333;
+  border-radius: 3px;
+}
+
+    /* Hero / Featured Product */
+    .hero {
+      background:#edacb6;
+      color: black;
+      max-width: 1200px;
+     padding:15px 32px;
+      margin: 0 auto;
+      height: 500px;
+      padding: 8rem 5% 6rem;
+       border-radius: 10px;
+      text-align: center;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .hero-content {
+      max-width: 1100px;
+      margin: 0 auto;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 4rem;
+    }
+
+    .hero-text {
+      flex: 1;
+      min-width: 300px;
+      text-align: left;
+    }
+
+    .hero-text h1 {
+      font-size: clamp(2.8rem, 7vw, 4.8rem);
+      margin-bottom: 1.2rem;
+      line-height: 1.1;
+    }
+
+    .hero-text p {
+      font-size: 15px;
+      color: #ccc;
+      margin-bottom: 2.5rem;
+      max-width: 520px;
+    }
+
+    .price {
+      font: size 320px;;
+      font-weight: bold;
+      color: #ce218c;
+      margin: 1.5rem 0;
+    }
+
+    .btn {
+      display: inline-block;
+      padding:15px 32px;
+      background: #d80f7e;
+      color: white;
+      font-weight: bold;
+      text-decoration: none;
+      border-radius: 8px;
+      font-size: 1.1rem;
+      transition: all 0.3s;
+    }
+
+    .btn:hover {
+      background: #ff4757;
+      transform: translateY(-3px);
+      box-shadow: 0 10px 25px rgba(255,107,107,0.4);
+    }
+
+    .hero-image {
+      flex: 1;
+      max-width: 600px;
+      text-align: center;
+    }
+
+    .hero-image img {
+      width: 100%;
+      max-width: 580px;
+      border-radius: 12px;
+      box-shadow: 0 20px 60px rgba(0,0,0,0.6);
+    }
+
+  .categories-section {
+  padding: 0 auto;
+  background: #f8f9fa;
+  text-align: left;
+}
+
+.section-title {
+  font-size: 2.8rem;
+  font-weight: 700;
+  color: #222;
+  margin-bottom: 3.5rem;
+}
+
+.categories-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 1.8rem;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.category-card {
+  display: flex;
+  align-items: center;
+  text-decoration: none;
+  color: white;
+  border-radius: 8px;
+  overflow: hidden;
+  padding: 0 auto;
+  width: 380px;
+  height: 80px;                    /* fixed compact height */
+  background: var(--card-bg);
+  box-shadow: 0 6px 20px rgba(0,0,0,0.12);
+  transition: all 0.3s ease;
+}
+
+.category-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 16px 32px rgba(0,0,0,0.18);
+}
+
+.category-image {
+  flex: 0 0 80px;                   /* fixed width for image/icon */
+  height: 70px;
+  display: flex;
+  align-items: right;
+  justify-content: right;
+  margin-right: 1.2rem;
+  overflow: hidden;
+}
+
+.category-image img {
+  max-width: 90%;
+  max-height: 90%;
+  object-position: right;
+  transition: transform 0.35s ease;
+}
+
+.category-card:hover .category-image img {
+  transform: scale(1.15);
+}
+
+.category-label {
+  font-size: 1.45rem;
+  font-weight: 600;
+  text-align:left ;
+  flex: 1;
+  text-shadow: 0 1px 4px rgba(0,0,0,0.4);
+}
+    /* Featured Products */
+    .products {
+      padding: 0 auto;
+      background: #f8f9fa;
+    }
+   
+
+    .product-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 2.5rem;
+      max-width: 1380px;
+      margin: 0 auto 4rem;
+    }
+
+    .product-card {
+      background: white;
+      border-radius: 16px;
+      overflow: hidden;
+      height: 500px;
+      width: 350px ;
+      padding: 0 auto;
+      border: 1px solid gray;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+      transition: all 0.35s;
+      gap: 1px;;
+    }
+
+    .product-card:hover {
+      transform: translateY(-12px);
+      box-shadow: 0 20px 50px rgba(0,0,0,0.15);
+    }
+
+    .product-img {
+      width: 100%;
+      height: 180px;
+      object-fit: contain;
+      padding: 2rem;
+      background: #f9f9f9;
+    }
+
+    .product-info {
+      padding: 1.8rem;
+      text-align: center;
+    }
+
+    .product-info h3 {
+      font-size: 1.4rem;
+      margin-bottom: 0.8rem;
+    }
+
+    .product-price {
+      font-size: 1.8rem;
+      font-weight: bold;
+      color: black;
+      margin: 1rem 0;
+    }
+    .Shoes-btn, .backpack-btn {
+  background: black;  
+  color: white;
+  padding: 12px 28px;
+  border-radius: 10px;
+  text-decoration: none;
+  font-weight: bold;
+  display: inline-block;
+  transition: all 0.25s ease;
+}
+
+.Shoes-btn:hover {
+  background: #b91c1c;         
+ 
+  transform: translateY(-2px);
+  box-shadow: 0 10px 20px rgba(216, 15, 126, 0.25);
+}
+
+    /* Newsletter */
+    .newsletter {
+      background:rgb(249, 231, 216);
+      max-width: 1200px;
+      width: 100%;
+      margin: 0 auto;
+      color: white;
+      padding: 8rem 5%;
+      text-align: center;
+    }
+
+    .newsletter h2 {
+      font-size: 2.8rem;
+      margin-bottom: 1rem;
+      color: #000;
+    }
+
+    .newsletter p {
+      font-size: 1.3rem;
+      color:black;
+      margin-bottom: 2.5rem;
+      max-width: 600px;
+      margin-left: auto;
+      margin-right: auto;
+    }
+
+    .newsletter-form {
+      max-width: 540px;
+      margin: 0 auto;
+      display: flex;
+      border-radius: 12px;
+      overflow: hidden;
+    }
+
+    .newsletter-form input {
+      flex: 1;
+      padding: 1.2rem 1.8rem;
+      border: none;
+      font-size: 1.1rem;
+    }
+
+    .newsletter-form button {
+      padding: 15px 32px;
+      background: #e439a3;
+      color: white;
+      border: none;
+      font-weight: bold;
+      font-size: 1.1rem;
+      cursor: pointer;
+      transition: background 0.3s;
+    }
+
+    .newsletter-form button:hover {
+      background: #e23e80;
+    }
